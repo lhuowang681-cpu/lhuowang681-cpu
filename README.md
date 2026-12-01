@@ -28,6 +28,13 @@ A trajectory-driven evaluation and diagnosis project connecting **agent runs, ex
 
 [Architecture & offline demo](https://github.com/lhuowang681-cpu/agent-eval-project#快速体验) · [Experiments & results](https://github.com/lhuowang681-cpu/agent-eval-project#验证与实验结果)
 
+### ⚡ AscendC Operator Optimization
+
+Two NPU operator projects from the preliminary and final rounds, with curated source, reference implementations, and archived results.
+
+- **[AddRmsNormBias · Preliminary](https://github.com/lhuowang681-cpu/cann-addrmsnormbias)** — fused residual addition, RMS normalization, and channel bias; historical **15/15 Pass, 85.22 points**. One archived evaluation point improved from **8.72 to 4.73 µs (1.84×)** relative to an earlier submission. [Results & numerical limits](https://github.com/lhuowang681-cpu/cann-addrmsnormbias/blob/main/docs/PERFORMANCE.md).
+- **[SinkhornNorm · Finals](https://github.com/lhuowang681-cpu/cann-sinkhornnorm)** — iterative row/column normalization; **7th place in the Southwest regional finals**. A historical public evaluation point decreased from **32.96 to 28.73 µs (12.83% lower latency)** across two official submissions. [Versions & results](https://github.com/lhuowang681-cpu/cann-sinkhornnorm/blob/main/docs/PERFORMANCE.md).
+
 ### 🖼️ Multimodal Learning Research
 
 Working on **multi-turn multimodal reasoning and visual grounding**.
