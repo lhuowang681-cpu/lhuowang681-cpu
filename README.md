@@ -21,12 +21,14 @@ A long-horizon job-search and interview workbench built with **React, FastAPI, a
 
 A trajectory-driven evaluation and diagnosis project connecting **agent runs, execution traces, evidence review, and failure analysis**.
 
-- Trace extraction and asynchronous diagnostic workers across TypeScript services, Python analysis, and PostgreSQL.
-- Evidence review that checks source identity and quotations, and distinguishes local faults, task outcomes, and causal claims.
-- Optional semantic sidecars with explicit budgets, plus event deduplication, failure-pattern grouping, and representative traces.
-- Validated PostgreSQL integration across 11 scenarios, compared rules and evidence review on 40 synthetic traces, and analyzed six real-model development requests.
+- Implemented PostgreSQL trace extraction, versioned asynchronous diagnostic jobs, worker leases, and structured Python results.
+- Integrated five-dimensional evidence review into the default diagnosis flow, with per-observation acceptance and candidate audit records.
+- Connected confirmed observations to event deduplication, six-dimensional failure-pattern grouping, TF-IDF / Medoid representative traces, and interactive Run / Case reports.
+- Fixed execution snapshots, multi-sample rubric aggregation, grader configuration errors, and asynchronous run completion. Added a configurable semantic generator with per-job budgets.
+- Built a diagnostic evaluation dataset with **126 canonical trajectories**, **140 candidate-review views**, source lineage, and template-family dev/test splits.
+- Completed **390 core TypeScript regressions**, **164 offline checks**, and **15 real PostgreSQL integration scenarios**; preserved per-case review comparisons and six historical real-model development requests.
 
-[Architecture & offline demo](https://github.com/lhuowang681-cpu/agent-eval-project#快速体验) · [Experiments & results](https://github.com/lhuowang681-cpu/agent-eval-project#验证与实验结果)
+[Architecture & results](https://github.com/lhuowang681-cpu/agent-eval-project) · [Diagnostic dataset](https://github.com/lhuowang681-cpu/agent-eval-project/tree/main/datasets/diagnostic_eval_v1) · [Integration report](https://github.com/lhuowang681-cpu/agent-eval-project/blob/main/docs/diagnosis/CONVERGENCE_REPORT.md)
 
 ### ⚡ AscendC Operator Optimization
 
