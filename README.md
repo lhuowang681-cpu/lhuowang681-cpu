@@ -28,7 +28,7 @@ A trajectory-driven evaluation and diagnosis project connecting **agent runs, ex
 - Built a diagnostic evaluation dataset with **126 canonical trajectories**, **140 candidate-review views**, source lineage, and template-family dev/test splits.
 - Completed **390 core TypeScript regressions**, **164 offline checks**, and **15 real PostgreSQL integration scenarios**; preserved per-case review comparisons and six historical real-model development requests.
 
-[Architecture & results](https://github.com/lhuowang681-cpu/agent-eval-project) · [Diagnostic dataset](https://github.com/lhuowang681-cpu/agent-eval-project/tree/main/datasets/diagnostic_eval_v1) · [Integration report](https://github.com/lhuowang681-cpu/agent-eval-project/blob/main/docs/diagnosis/CONVERGENCE_REPORT.md)
+[Architecture & results](https://github.com/lhuowang681-cpu/agent-eval-project) · [Diagnostic dataset](https://github.com/lhuowang681-cpu/agent-eval-project/tree/main/datasets/diagnostic_eval_v1) · [Architecture](https://github.com/lhuowang681-cpu/agent-eval-project/blob/main/docs/architecture.md)
 
 ### ⚡ AscendC Operator Optimization
 
